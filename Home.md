@@ -1,3 +1,5 @@
+![A collage of avsegmenter outputs for two example recordings, a pianist and a dancer: the web player with its timeline, a motiongram, a keyframe, a videogram, the parts, pieces and segments as bands, and the research tracks](https://raw.githubusercontent.com/fourMs/avsegmenter/main/docs/img/avsegmenter_readme.png)
+
 avsegmenter segments audio–video recordings of events (concerts, lectures, PhD defences, panels)
 into parts, pieces, speaker turns and segments, describes each, and exports a web player and
 standard archival metadata. It runs locally, and nothing leaves the machine unless asked to.
